@@ -1,5 +1,5 @@
 [project]
-name = "nanobanana-mcp-server"
+name = "iflow-mcp_nanobanana-mcp-server"
 version = "0.1.6"
 description = "A production-ready MCP server for AI-powered image generation using Gemini 2.5 Flash Image"
 authors = [
